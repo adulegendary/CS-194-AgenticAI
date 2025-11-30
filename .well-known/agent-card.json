@@ -1,0 +1,7 @@
+{
+  "name": "Adonai Test Agent",
+  "version": "0.0.1",
+  "description": "Minimal test agent served via AgentBeats controller.",
+  "capabilities": ["test"],
+  "author": "Adonai"
+}
